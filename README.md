@@ -5,10 +5,10 @@ Minimalist, offline-first audiophile music player for Android built with Kotlin,
 ## Screenshots
 
 <p align="center">
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="210" alt="Now Playing" />
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="210" alt="Parametric EQ" />
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="210" alt="Library" />
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="210" alt="Audio Settings" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="175" alt="Now Playing" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="175" alt="Parametric EQ" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="175" alt="Library" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="175" alt="Audio Settings" />
 </p>
 
 ## Features
