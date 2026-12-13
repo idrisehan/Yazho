@@ -34,10 +34,7 @@
 ## Screenshots
 
 <p align="center">
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="23%" alt="Library View" />
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="23%" alt="Now Playing" />
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="23%" alt="Equalizer & DSP" />
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="23%" alt="Synced Lyrics" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.png" width="100%" alt="Yazho Showcase" />
 </p>
 
 ---
