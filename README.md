@@ -2,6 +2,15 @@
 
 Minimalist, offline-first audiophile music player for Android built with Kotlin, Jetpack Compose, and Media3.
 
+## Screenshots
+
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" width="210" alt="Now Playing" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" width="210" alt="Parametric EQ" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" width="210" alt="Library" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" width="210" alt="Audio Settings" />
+</p>
+
 ## Features
 - **Wide Codec & Hi-Res Support:** FLAC, ALAC, WAV, AIFF, DSD (DSF/DFF), APE, WavPack (WV), Opus, Ogg Vorbis, AAC, and MP3 via Media3 and FFmpeg decoders.
 - **64-Bit Biquad Parametric EQ:** Switch between a 10-band graphic equalizer and up to 20 customizable parametric filter bands (Peaking, Low Shelf, High Shelf, Low-Pass, High-Pass, Notch, All-Pass).
